@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stylized "G" -->
+    <path
+        android:pathData="M25,40 C25,25 70,25 70,40 L70,50 L45,50 L45,65 L70,65 L70,75 C70,90 25,90 25,75 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="25"
+                android:startY="25"
+                android:endX="70"
+                android:endY="90"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFD700" /> <!-- Gold -->
+                <item android:offset="0.5" android:color="#B8860B" /> <!-- Dark Goldenrod -->
+                <item android:offset="1.0" android:color="#D4AF37" /> <!-- Metallic Gold -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized "Z" overlapping -->
+    <path
+        android:pathData="M50,45 L85,45 L85,52 L65,78 L85,78 L85,85 L50,85 L50,78 L70,52 L50,52 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="50"
+                android:startY="45"
+                android:endX="85"
+                android:endY="85"
+                android:type="linear">
+                <item android:offset="0.0" android:color="#FFFACD" /> <!-- Lemon Chiffon (Highlight) -->
+                <item android:offset="0.5" android:color="#FFD700" /> <!-- Gold -->
+                <item android:offset="1.0" android:color="#8B6508" /> <!-- Darker Gold (Shadow) -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- "GENZ CLUB" Text Effect at bottom -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M30,92 L78,92 L78,96 L30,96 Z" />
+
+</vector>
